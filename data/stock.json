@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:55:52.581Z",
+ "updatedAt": "2026-12-22T18:39:46.890Z",
  "items": [
   {
    "producto": "Colección con Póster",
@@ -8,7 +8,7 @@
    "url": "https://tcg.otakuya.es/products/pokemon-tcg-30th-poster-collection-espanol?variant=64036851548537",
    "status": "in_stock",
    "price": 34.99,
-   "checkedAt": "2026-12-22T11:55:16.070Z"
+   "checkedAt": "2026-12-22T18:39:07.317Z"
   },
   {
    "producto": "Colección con Póster",
@@ -17,7 +17,7 @@
    "url": "https://thepoke.shop/comprar/30-aniversario-poster-collection-pokemon/",
    "status": "in_stock",
    "price": 39.95,
-   "checkedAt": "2026-12-22T11:55:16.837Z"
+   "checkedAt": "2026-12-22T18:39:08.147Z"
   },
   {
    "producto": "Colección con Póster",
@@ -26,7 +26,7 @@
    "url": "https://sunnystore.es/products/poster-collection-30th-celebraciones-espanol?variant=56913364517250",
    "status": "out",
    "price": 34.9,
-   "checkedAt": "2026-12-22T11:55:19.039Z"
+   "checkedAt": "2026-12-22T18:39:08.868Z"
   },
   {
    "producto": "Colección con Póster",
@@ -35,7 +35,7 @@
    "url": "https://elitestoretcg.com/products/celebraciones-30th-poster-collection-espanol?variant=54184372502856",
    "status": "in_stock",
    "price": 34.95,
-   "checkedAt": "2026-12-22T11:55:19.718Z"
+   "checkedAt": "2026-12-22T18:39:09.526Z"
   },
   {
    "producto": "Colección con Póster",
@@ -44,7 +44,7 @@
    "url": "https://lanavetcg.com/products/reserva-colecion-con-poster-celebracion-30-aniversario-espanol?variant=57432537432439",
    "status": "unknown",
    "price": null,
-   "checkedAt": "2026-12-22T11:55:20.416Z"
+   "checkedAt": "2026-12-22T18:39:10.206Z"
   },
   {
    "producto": "Caja ex (Sylveon / Greninja)",
@@ -53,18 +53,16 @@
    "url": "https://tcg.otakuya.es/products/pokemon-tcg-30th-ex-box-espanol?variant=64036829757817",
    "status": "in_stock",
    "price": 39.99,
-   "checkedAt": "2026-12-22T11:55:21.609Z"
+   "checkedAt": "2026-12-22T18:39:15.253Z"
   },
   {
    "producto": "Caja ex (Sylveon / Greninja)",
    "idioma": "ES",
    "tienda": "Reino de Cartas",
    "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/30-aniversario/pokemon-tcg-celebracion-30-o-aniversario-pokemon-ex-box-sylveon-greninja-espanol/",
-   "status": "error",
+   "status": "in_stock",
    "price": 39.89,
-   "lastStatus": "in_stock",
-   "error": "fetch failed",
-   "checkedAt": "2026-12-22T11:55:22.228Z"
+   "checkedAt": "2026-12-22T18:39:15.877Z"
   },
   {
    "producto": "Caja ex (Sylveon / Greninja)",
@@ -73,7 +71,7 @@
    "url": "https://lanavetcg.com/products/reserva-coleccion-sylveon-ex-celebracion-30-aniversario-espanol?variant=57432555880823",
    "status": "unknown",
    "price": null,
-   "checkedAt": "2026-12-22T11:55:23.073Z"
+   "checkedAt": "2026-12-22T18:39:16.912Z"
   },
   {
    "producto": "Caja ex (Sylveon / Greninja)",
@@ -82,7 +80,7 @@
    "url": "https://sunnystore.es/products/ex-box-30th-celebraciones-espanol?variant=56913298817410",
    "status": "out",
    "price": 38.9,
-   "checkedAt": "2026-12-22T11:55:23.864Z"
+   "checkedAt": "2026-12-22T18:39:17.809Z"
   },
   {
    "producto": "Carpeta / Álbum Binder",
@@ -91,7 +89,7 @@
    "url": "https://tcg.otakuya.es/products/pokemon-tcg-30th-binder-collection-espanol?variant=64036829036921",
    "status": "out",
    "price": 59.99,
-   "checkedAt": "2026-12-22T11:55:24.457Z"
+   "checkedAt": "2026-12-22T18:39:18.448Z"
   },
   {
    "producto": "Carpeta / Álbum Binder",
@@ -100,7 +98,7 @@
    "url": "https://lanavetcg.com/products/reserva-album-30-aniversario-espanol?variant=57486481457527",
    "status": "out",
    "price": 59.9,
-   "checkedAt": "2026-12-22T11:55:25.055Z"
+   "checkedAt": "2026-12-22T18:39:19.062Z"
   },
   {
    "producto": "Carpeta / Álbum Binder",
@@ -109,7 +107,7 @@
    "url": "https://cardzone.es/products/caja-binder-celebracion-30-aniversario-espanol?variant=58609271734616",
    "status": "out",
    "price": 64.95,
-   "checkedAt": "2026-12-22T11:55:25.604Z"
+   "checkedAt": "2026-12-22T18:39:19.649Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -118,7 +116,7 @@
    "url": "https://sunnystore.es/products/etb-pokemon-3oth-celebraciones-elite-trainer-box-espanol?variant=56913275322754",
    "status": "out",
    "price": 84.9,
-   "checkedAt": "2026-12-22T11:55:26.420Z"
+   "checkedAt": "2026-12-22T18:39:20.400Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -127,7 +125,7 @@
    "url": "https://canarypop.es/products/pre-venta-caja-de-entrenador-elite-celebracion-30th-espanol?variant=54047287443803",
    "status": "out",
    "price": 77,
-   "checkedAt": "2026-12-22T11:55:26.996Z"
+   "checkedAt": "2026-12-22T18:39:20.987Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -136,7 +134,7 @@
    "url": "https://metamorphcenter.com/products/danada-etb-celebracion-30-aniversario-espanol?variant=55468455559510",
    "status": "out",
    "price": 63.95,
-   "checkedAt": "2026-12-22T11:55:27.785Z"
+   "checkedAt": "2026-12-22T18:39:21.804Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -147,7 +145,7 @@
    "price": 59.9,
    "lastStatus": null,
    "error": "fetch failed",
-   "checkedAt": "2026-12-22T11:55:28.402Z"
+   "checkedAt": "2026-12-22T18:39:22.462Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -158,7 +156,7 @@
    "price": null,
    "lastStatus": null,
    "error": "HTTP 451",
-   "checkedAt": "2026-12-22T11:55:29.226Z"
+   "checkedAt": "2026-12-22T18:39:23.263Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -167,7 +165,7 @@
    "url": "https://1001tcg.com/products/etb-pokemon-30-aniversario-ingles?variant=58752932544843",
    "status": "in_stock",
    "price": 170,
-   "checkedAt": "2026-12-22T11:55:29.774Z"
+   "checkedAt": "2026-12-22T18:39:23.831Z"
   },
   {
    "producto": "Caja de Entrenador Élite (ETB)",
@@ -175,8 +173,8 @@
    "tienda": "Zatu",
    "url": "https://zatu.com/products/pok-mon-tcg-30th-celebration-elite-trainer-box?variant=57057314341242",
    "status": "out",
-   "price": 139.82,
-   "checkedAt": "2026-12-22T11:55:30.436Z"
+   "price": 139.93,
+   "checkedAt": "2026-12-22T18:39:24.520Z"
   },
   {
    "producto": "Minilata",
@@ -187,7 +185,7 @@
    "price": null,
    "lastStatus": null,
    "error": "HTTP 403",
-   "checkedAt": "2026-12-22T11:55:31.781Z"
+   "checkedAt": "2026-12-22T18:39:26.030Z"
   },
   {
    "producto": "Minilata",
@@ -196,7 +194,7 @@
    "url": "https://cardzone.es/products/mini-lata-celebracion-30-aniversario-espanol?variant=58672130359640",
    "status": "out",
    "price": 22.95,
-   "checkedAt": "2026-12-22T11:55:32.360Z"
+   "checkedAt": "2026-12-22T18:39:26.705Z"
   },
   {
    "producto": "Minilata",
@@ -205,7 +203,7 @@
    "url": "https://thepoke.shop/comprar/mini-tin-celebracion-30-aniversario-pokemon-espanol/",
    "status": "in_stock",
    "price": 24.99,
-   "checkedAt": "2026-12-22T11:55:32.956Z"
+   "checkedAt": "2026-12-22T18:39:27.444Z"
   },
   {
    "producto": "Minilata",
@@ -214,7 +212,7 @@
    "url": "https://www.padis-store.com/44695-2859-pokemon-30-aniversario-minilata-2-sobres-espanol.html",
    "status": "in_stock",
    "price": 23.13,
-   "checkedAt": "2026-12-22T11:55:35.189Z"
+   "checkedAt": "2026-12-22T18:39:28.128Z"
   },
   {
    "producto": "Minilata",
@@ -223,7 +221,7 @@
    "url": "https://tcg.otakuya.es/products/pokemon-tcg-30th-mini-tins-espanol-copia?variant=64821898838393",
    "status": "out",
    "price": 27.95,
-   "checkedAt": "2026-12-22T11:55:36.873Z"
+   "checkedAt": "2026-12-22T18:39:29.599Z"
   },
   {
    "producto": "Blíster 2 sobres",
@@ -232,7 +230,7 @@
    "url": "https://thepoke.shop/comprar/30-aniversario-blister-2-sobres-pokemon/",
    "status": "out",
    "price": 29.95,
-   "checkedAt": "2026-12-22T11:55:37.498Z"
+   "checkedAt": "2026-12-22T18:39:30.211Z"
   },
   {
    "producto": "Blíster 2 sobres",
@@ -241,7 +239,7 @@
    "url": "https://sunnystore.es/products/blister-2-sobres-30th-celebraciones-espanol?variant=56913367892354",
    "status": "out",
    "price": 18.9,
-   "checkedAt": "2026-12-22T11:55:38.947Z"
+   "checkedAt": "2026-12-22T18:39:30.886Z"
   },
   {
    "producto": "Blíster 2 sobres",
@@ -250,7 +248,7 @@
    "url": "https://elitestoretcg.com/products/celebraciones-30th-blister-2-pack-espanol?variant=54184378696008",
    "status": "in_stock",
    "price": 24.95,
-   "checkedAt": "2026-12-22T11:55:39.546Z"
+   "checkedAt": "2026-12-22T18:39:31.545Z"
   },
   {
    "producto": "Blíster 2 sobres",
@@ -259,7 +257,7 @@
    "url": "https://www.game.es/pack-blister-de-cartas-pokemon-30-aniversario-castellano-merchandising-266953",
    "status": "out",
    "price": 15.99,
-   "checkedAt": "2026-12-22T11:55:40.144Z"
+   "checkedAt": "2026-12-22T18:39:32.163Z"
   },
   {
    "producto": "Booster Bundle (6 sobres)",
@@ -268,7 +266,7 @@
    "url": "https://www.padis-store.com/44697-pokemon-30-aniversario-bundle-6-sobres-espanol.html",
    "status": "out",
    "price": 66.11,
-   "checkedAt": "2026-12-22T11:55:42.223Z"
+   "checkedAt": "2026-12-22T18:39:33.715Z"
   },
   {
    "producto": "Booster Bundle (6 sobres)",
@@ -277,7 +275,7 @@
    "url": "https://canarypop.es/products/booster-bundle-30th-celebracion-espanol?variant=54284320571739",
    "status": "out",
    "price": 55,
-   "checkedAt": "2026-12-22T11:55:43.906Z"
+   "checkedAt": "2026-12-22T18:39:35.186Z"
   },
   {
    "producto": "Booster Bundle (6 sobres)",
@@ -286,7 +284,7 @@
    "url": "https://lanavetcg.com/products/reserva-booster-bundle-30-aniversario?variant=57486362345847",
    "status": "out",
    "price": 42.9,
-   "checkedAt": "2026-12-22T11:55:44.596Z"
+   "checkedAt": "2026-12-22T18:39:35.912Z"
   },
   {
    "producto": "Booster Bundle (6 sobres)",
@@ -297,7 +295,7 @@
    "price": 38.9,
    "lastStatus": null,
    "error": "fetch failed",
-   "checkedAt": "2026-12-22T11:55:45.177Z"
+   "checkedAt": "2026-12-22T18:39:36.659Z"
   },
   {
    "producto": "Colección Ultra-Premium (Espeon)",
@@ -308,7 +306,7 @@
    "price": 209.9,
    "lastStatus": null,
    "error": "fetch failed",
-   "checkedAt": "2026-12-22T11:55:45.930Z"
+   "checkedAt": "2026-12-22T18:39:37.412Z"
   },
   {
    "producto": "Colección Ultra-Premium (Espeon)",
@@ -317,7 +315,7 @@
    "url": "https://thepoke.shop/comprar/30-aniversario-ultra-premium-collection-pokemon-tcg-espanol/",
    "status": "out",
    "price": 299,
-   "checkedAt": "2026-12-22T11:55:46.682Z"
+   "checkedAt": "2026-12-22T18:39:38.165Z"
   },
   {
    "producto": "Colección Ultra-Premium (Espeon)",
@@ -326,18 +324,16 @@
    "url": "https://lanavetcg.com/products/upc-espeon-30-aniversario?variant=57515396071799",
    "status": "unknown",
    "price": null,
-   "checkedAt": "2026-12-22T11:55:47.471Z"
+   "checkedAt": "2026-12-22T18:39:39.518Z"
   },
   {
    "producto": "Colección con Figura (Mew)",
    "idioma": "ES",
    "tienda": "Reino de Cartas",
    "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/30-aniversario/pokemon-tcg-celebracion-30-o-aniversario-figure-collection-mew-v1-espanol/",
-   "status": "error",
+   "status": "in_stock",
    "price": 64.99,
-   "lastStatus": "in_stock",
-   "error": "fetch failed",
-   "checkedAt": "2026-12-22T11:55:48.283Z"
+   "checkedAt": "2026-12-22T18:39:42.264Z"
   },
   {
    "producto": "Colección con Figura (Mew)",
@@ -346,7 +342,7 @@
    "url": "https://lanavetcg.com/products/coleccion-mew-30-aniversario-espanol?variant=57515435753847",
    "status": "unknown",
    "price": null,
-   "checkedAt": "2026-12-22T11:55:49.036Z"
+   "checkedAt": "2026-12-22T18:39:43.243Z"
   },
   {
    "producto": "Mazo de Combate (Espeon / Umbreon)",
@@ -355,7 +351,7 @@
    "url": "https://tcg.otakuya.es/products/pokemon-tcg-30th-battle-deck-espanol?variant=64037416305017",
    "status": "in_stock",
    "price": 46.95,
-   "checkedAt": "2026-12-22T11:55:49.839Z"
+   "checkedAt": "2026-12-22T18:39:44.095Z"
   },
   {
    "producto": "Mazo de Combate (Espeon / Umbreon)",
@@ -366,7 +362,7 @@
    "price": null,
    "lastStatus": null,
    "error": "HTTP 403",
-   "checkedAt": "2026-12-22T11:55:50.435Z"
+   "checkedAt": "2026-12-22T18:39:44.701Z"
   },
   {
    "producto": "Colección Premium Ditto",
@@ -375,7 +371,7 @@
    "url": "https://lanavetcg.com/products/coleccion-ditto-30-aniversario-espanol?variant=57515423629687",
    "status": "unknown",
    "price": null,
-   "checkedAt": "2026-12-22T11:55:51.009Z"
+   "checkedAt": "2026-12-22T18:39:45.284Z"
   },
   {
    "producto": "Colección Premium Ditto",
@@ -386,7 +382,7 @@
    "price": 58.9,
    "lastStatus": null,
    "error": "fetch failed",
-   "checkedAt": "2026-12-22T11:55:51.828Z"
+   "checkedAt": "2026-12-22T18:39:46.136Z"
   }
  ]
 }
